@@ -26,6 +26,8 @@ Test out the code and make sure tests pass
 
 if all well from preceding step, run <command to build release>, else file JIRA issues against <version> in JIRA and let folks known on dev list; fix them
 
+#### Tag and distribute
+
 Tag git with release tag
 
 Create a staged repository at http://**** for maven artifacts. Check the staged repository and if all looks well, close the repository, but don't release it yet).
