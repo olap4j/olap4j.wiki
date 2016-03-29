@@ -1,10 +1,10 @@
-# # # # # Release Process (VERY ROUGH)
+# Release Process (VERY ROUGH)
 
-## ## ## ## ## How to release
+## How to release
 
 This page documents the OLAP4J release process.
 
-### ### ### ### ### Steps
+### Steps
 
 Push off all open issues to the next release; any critical or blocker issues should be resolved on mailing list. Discuss any issues that you are unsure of on the mailing list.
 Make sure you have your PGP key entered into :
@@ -13,7 +13,7 @@ Update CHANGES.txt to reflect release date
 
 Verify RAT license checks
 mvn -Paudit package
-if all well from preceding step then move onto next step, else let folks know and file JIRA issues; fix them (wink)
+if all well from preceding step then move onto next step, else let folks know and file JIRA issues; fix them
 
 Test out the code and make sure tests pass
 <command to test>
@@ -69,7 +69,7 @@ Thanks!
 
 P.S. Here is my +1.
 
-If VOTE passes with 3+ OLAP4J PMC votes, move onto next step. If VOTE does not pass, repeat steps 3-on until it does.
+If VOTE passes with 3+ OLAP4J committer votes, move onto next step. If VOTE does not pass, repeat steps 3-on until it does.
 Create a maintenance branch version. This should be created from the VOTEd on tag.
 
 Publish to Maven Central
